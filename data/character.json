@@ -1,11 +1,11 @@
 {
  "v": 1,
- "saved": "2026-12-27T02:23:16.346Z",
+ "saved": "2026-12-27T03:08:13.029Z",
  "sheet": {
   "f": {
    "a-ini": "3",
    "tr-cost": "28,000¥ new · Legal · Avail 2/48 hrs ",
-   "name": "Boogeyman",
+   "name": "Lino",
    "v-aka": "Babayaga · Babay · Boogeyman",
    "tr-sens": "1 / —",
    "tr-cargo": "100 / 250",
@@ -15,7 +15,7 @@
   "cm": {}
  },
  "gear": {
-  "cash": 50545,
+  "cash": 50285,
   "items": [
    {
     "n": "Ares Predator (heavy pistol)",
@@ -120,7 +120,7 @@
    {
     "n": "Grenade: Smoke (IR/thermal)",
     "c": 80,
-    "g": "s"
+    "g": "w"
    },
    {
     "n": "Grenade: Smoke (IR/thermal)",
@@ -196,6 +196,26 @@
     "n": "Trauma Patch",
     "c": 500,
     "g": "s"
+   },
+   {
+    "n": "Ammo: Explosive (x10)",
+    "c": 50,
+    "g": "w"
+   },
+   {
+    "n": "Grenade: Offensive (HE/AP)",
+    "c": 30,
+    "g": "w"
+   },
+   {
+    "n": "Grenade: Smoke",
+    "c": 30,
+    "g": "w"
+   },
+   {
+    "n": "Stimulant Patch",
+    "c": 150,
+    "g": "w"
    }
   ]
  }
