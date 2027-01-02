@@ -1,11 +1,11 @@
 {
  "v": 1,
- "saved": "2026-12-27T03:08:13.029Z",
+ "saved": "2027-01-02T02:05:22.995Z",
  "sheet": {
   "f": {
    "a-ini": "3",
    "tr-cost": "28,000¥ new · Legal · Avail 2/48 hrs ",
-   "name": "Lino",
+   "name": "Liho",
    "v-aka": "Babayaga · Babay · Boogeyman",
    "tr-sens": "1 / —",
    "tr-cargo": "100 / 250",
@@ -15,7 +15,7 @@
   "cm": {}
  },
  "gear": {
-  "cash": 50285,
+  "cash": 50205,
   "items": [
    {
     "n": "Ares Predator (heavy pistol)",
@@ -145,7 +145,7 @@
    {
     "n": "Ruthenium Cloak",
     "c": 27500,
-    "g": "s"
+    "g": "w"
    },
    {
     "n": "Ammo: Gel (x10)",
@@ -215,6 +215,16 @@
    {
     "n": "Stimulant Patch",
     "c": 150,
+    "g": "w"
+   },
+   {
+    "n": "Grenade: Gas (Neuro-Stun)",
+    "c": 50,
+    "g": "w"
+   },
+   {
+    "n": "Ammo: Gel (x10)",
+    "c": 30,
     "g": "w"
    }
   ]
