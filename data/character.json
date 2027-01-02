@@ -1,6 +1,6 @@
 {
  "v": 1,
- "saved": "2027-01-02T02:05:22.995Z",
+ "saved": "2027-01-02T04:13:09.148Z",
  "sheet": {
   "f": {
    "a-ini": "3",
@@ -10,12 +10,13 @@
    "tr-sens": "1 / —",
    "tr-cargo": "100 / 250",
    "sk11n": "Demolitions (INT) ",
-   "edges-extra": "I’m "
+   "edges-extra": "I’m ",
+   "v-tk": "5"
   },
   "cm": {}
  },
  "gear": {
-  "cash": 50205,
+  "cash": 50195,
   "items": [
    {
     "n": "Ares Predator (heavy pistol)",
@@ -225,6 +226,16 @@
    {
     "n": "Ammo: Gel (x10)",
     "c": 30,
+    "g": "w"
+   },
+   {
+    "n": "Ammo: Regular (x10)",
+    "c": 5,
+    "g": "w"
+   },
+   {
+    "n": "Ammo: Regular (x10)",
+    "c": 5,
     "g": "w"
    }
   ]
